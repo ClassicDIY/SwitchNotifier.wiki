@@ -3,7 +3,7 @@ Welcome to the SwitchNotifier wiki!
 # Flashing the ESP32 SwitchNotifier Publisher from a Windows 10 PC
 
 <p align="center">
-<img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/SIM7600G.PNG width=500>
+<img src=https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/SIM7600G.PNG width=500>
 </p>
 
 Connect your ESP32 device to a USB port on your PC.
