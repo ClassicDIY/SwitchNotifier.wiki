@@ -32,14 +32,9 @@ Press Setup WIFI and enter your wifi SSID and password
 
 The flasher tool will launch your default browser with the SwitchNotifier home page.
 
-<h2>SwitchNotifier home page</h2>
-
-<p align="center">
-  <img src="https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/home.PNG" width="320"/>
-</p>
-
 <h2>SwitchNotifier configure page</h2>
-<p>  *** Use the following to access the configuration page; </p>
+<p>  Click on the "Configure page" link to setup the SwitchNotifier</p>
+<p>  *** Use the following default credentials to access the configuration page; </p>
 <p> user: admin </p>
 <p> password: SwitchNotifier </p>
  
