@@ -1,6 +1,6 @@
 Welcome to the SwitchNotifier wiki!
 
-# Flashing the ESP32 SwitchNotifier Publisher from a Windows 10 PC
+# Flashing the ESP32 SwitchNotifier Publisher
 
 <p align="center">
 <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/SIM7600G.PNG width=500>
