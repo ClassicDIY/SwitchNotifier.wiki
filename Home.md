@@ -3,7 +3,7 @@ Welcome to the SwitchNotifier wiki!
 # Flashing the ESP32 SwitchNotifier Publisher from a Windows 10 PC
 
 <p align="center">
-<img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/ESP32-pinout-mapping.png width=500>
+<img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/SIM7600G.PNG width=500>
 </p>
 
 Connect your ESP32 device to a USB port on your PC.
@@ -15,19 +15,19 @@ go to the extracted folder and run flasher.exe.
 Press the !Flash button to start the flashing process.
    
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/Flasher1.PNG>    
+    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/Flasher1.PNG>    
 </p>
 
 You may have to press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/FlashLog.PNG>    
+    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/FlashLog.PNG>    
 </p>
 
 Press Setup WIFI and enter your wifi SSID and password
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/WifiConfig.PNG>    
+    <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/WifiConfig.PNG>    
 </p>
 
 The flasher tool will launch your default browser with the SwitchNotifier home page.
