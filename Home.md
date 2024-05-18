@@ -30,15 +30,15 @@ Press Setup WIFI and enter your wifi SSID and password
     <img src=https://github.com/ClassicDIY/SwitchNotifier/blob/master/pictures/WifiConfig.PNG>    
 </p>
 
-The flasher tool will launch your default browser with the TS45ToMQTT home page.
+The flasher tool will launch your default browser with the SwitchNotifier home page.
 
-<h2>TS46ToMQTT home page</h2>
+<h2>SwitchNotifier home page</h2>
 
 <p align="center">
   <img src="https://github.com/ClassicDIY/SwitchNotifier/blob/main/pictures/home.PNG" width="320"/>
 </p>
 
-<h2>TS46ToMQTT configure page</h2>
+<h2>SwitchNotifier configure page</h2>
 <p>  *** Use the following to access the configuration page; </p>
 <p> user: admin </p>
 <p> password: SwitchNotifier </p>
